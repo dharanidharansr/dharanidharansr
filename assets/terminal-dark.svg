@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 324" width="840" height="324" role="img" aria-label="dharanidharan@dev terminal profile">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .bar { fill: #161b22; }
+    .divider { stroke: #30363d; stroke-width: 1; }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 13.5px;
+    }
+    .title {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 12px;
+      fill: #8b949e;
+    }
+    .dir { fill: #58a6ff; font-weight: 600; }
+    .arrow { fill: #3fb950; font-weight: 700; }
+    .cmd { fill: #e6edf3; }
+    .punct { fill: #8b949e; }
+    .key { fill: #7ee787; }
+    .str { fill: #a5d6ff; }
+    .cursor {
+      fill: #3fb950;
+      animation: blink 1.1s steps(1, end) infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="frame">
+      <rect x="0.5" y="0.5" width="839" height="323" rx="10" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect x="0.5" y="0.5" width="839" height="323" rx="10" class="bg" />
+    <rect x="0" y="0" width="840" height="36" class="bar" />
+    <line x1="0" y1="36.5" x2="840" y2="36.5" class="divider" />
+
+    <!-- Window controls -->
+    <circle cx="22" cy="18" r="5.5" fill="#ff5f56" opacity="0.85" />
+    <circle cx="40" cy="18" r="5.5" fill="#ffbd2e" opacity="0.85" />
+    <circle cx="58" cy="18" r="5.5" fill="#27c93f" opacity="0.85" />
+    <text x="420" y="22" text-anchor="middle" class="title">dharanidharan@dev: ~</text>
+
+    <!-- Prompt line -->
+    <text x="28" y="68" class="mono"><tspan class="dir">~/dharanidharansr</tspan><tspan class="arrow" dx="8">❯</tspan><tspan class="cmd" dx="8">cat profile.json</tspan></text>
+
+    <!-- JSON output -->
+    <text x="28" y="98" class="mono punct">{</text>
+
+    <text x="46" y="122" class="mono key">"name"<tspan class="punct">:</tspan></text>
+    <text x="162" y="122" class="mono str">"Dharanidharan S R"<tspan class="punct">,</tspan></text>
+
+    <text x="46" y="146" class="mono key">"role"<tspan class="punct">:</tspan></text>
+    <text x="162" y="146" class="mono str">"Full-Stack Developer &amp; AI Engineer"<tspan class="punct">,</tspan></text>
+
+    <text x="46" y="170" class="mono key">"edu"<tspan class="punct">:</tspan></text>
+    <text x="162" y="170" class="mono str">"AI &amp; Data Science @ Kongu Engineering College"<tspan class="punct">,</tspan></text>
+
+    <text x="46" y="194" class="mono key">"focus"<tspan class="punct">:</tspan></text>
+    <text x="162" y="194" class="mono"><tspan class="punct">[</tspan><tspan class="str">"web-apps"</tspan><tspan class="punct">, </tspan><tspan class="str">"ai-systems"</tspan><tspan class="punct">, </tspan><tspan class="str">"apis"</tspan><tspan class="punct">, </tspan><tspan class="str">"cloud"</tspan><tspan class="punct">],</tspan></text>
+
+    <text x="46" y="218" class="mono key">"languages"<tspan class="punct">:</tspan></text>
+    <text x="162" y="218" class="mono"><tspan class="punct">[</tspan><tspan class="str">"ts"</tspan><tspan class="punct">, </tspan><tspan class="str">"js"</tspan><tspan class="punct">, </tspan><tspan class="str">"python"</tspan><tspan class="punct">, </tspan><tspan class="str">"go"</tspan><tspan class="punct">, </tspan><tspan class="str">"java"</tspan><tspan class="punct">, </tspan><tspan class="str">"c++"</tspan><tspan class="punct">],</tspan></text>
+
+    <text x="46" y="242" class="mono key">"site"<tspan class="punct">:</tspan></text>
+    <text x="162" y="242" class="mono str">"https://dharanidharansr.me"</text>
+
+    <text x="28" y="266" class="mono punct">}</text>
+
+    <!-- Ready prompt with blinking cursor -->
+    <text x="28" y="296" class="mono"><tspan class="dir">~/dharanidharansr</tspan><tspan class="arrow" dx="8">❯</tspan></text>
+    <rect x="190" y="283" width="8.5" height="16" rx="1" class="cursor" />
+  </g>
+</svg>
