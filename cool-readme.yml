@@ -1,0 +1,13 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: dharanidharansr
+show: [summary, languages, contributions, streaks]
+count:
+  private: true
+  orgs: true
+look:
+  style: floating
+  color: github
+  background: none
+cards:
+  summary:
+    ring: github
