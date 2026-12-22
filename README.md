@@ -8,7 +8,7 @@
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="./ligh1.png"
+      srcset="./light1.png"
     />
     <img
       src="./dark.png"
