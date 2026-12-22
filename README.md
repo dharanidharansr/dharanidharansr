@@ -4,14 +4,14 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="./profile-card-dark.png"
+      srcset="./dark.png"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="./profile-card-light.png"
+      srcset="./light.png"
     />
     <img
-      src="./profile-card-dark.png"
+      src="./dark.png"
       alt="Dharanidharan S R — dharanidharansr.is-a.dev"
       width="100%"
     />
